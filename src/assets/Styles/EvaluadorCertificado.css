@@ -1,0 +1,97 @@
+.evaluador-certificado-container {
+  padding: 2.5rem;
+  background-color: #f3faf6;
+  min-height: 80vh;
+  text-align: center;
+}
+
+.titulo-certificado {
+  font-size: 2.2rem;
+  color: #0a8046;
+  margin-bottom: 0.5rem;
+}
+
+.descripcion-certificado {
+  font-size: 1rem;
+  margin-bottom: 2rem;
+  color: #3f4a46;
+}
+
+.certificados-lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.certificado-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 1.2rem;
+  border-left: 5px solid #0a8046;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.certificado-card h3 {
+  color: #0a8046;
+  margin-bottom: 0.6rem;
+}
+
+.certificado-card p {
+  margin: 0.25rem 0;
+  color: #36413c;
+}
+
+.btn-descargar {
+  margin-top: 1rem;
+  background-color: #0a8046;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-descargar:hover {
+  background-color: #066437;
+}
+
+.sin-certificados,
+.alerta-error {
+  margin: 1rem auto 2rem;
+  padding: 0.9rem 1.2rem;
+  max-width: 520px;
+  background: #fff8e1;
+  border: 1px solid #f5c26b;
+  border-radius: 10px;
+  color: #7b4d00;
+}
+
+.cargando {
+  color: #0a8046;
+  font-weight: 600;
+}
+
+.volver-container {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+}
+
+.volver-btn {
+  background-color: #0a8046;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.volver-btn:hover {
+  background-color: #066437;
+}

@@ -1,0 +1,172 @@
+.evaluador-proyectos-container {
+  min-height: 100vh;
+  padding: 3rem 1.5rem;
+  background: #eef6f1;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.titulo-proyectos {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #0a8046;
+  margin-bottom: 0.5rem;
+}
+
+.descripcion-proyectos {
+  text-align: center;
+  color: #4a4a4a;
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.contenedor-filtros-lista {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.selector-ficha label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+  color: #2f4642;
+}
+
+.selector-ficha select {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 10px;
+  border: 1px solid #cfdcd5;
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  background: #fff;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.selector-ficha select:focus {
+  border-color: #0a8046;
+  box-shadow: 0 0 6px rgba(10, 128, 70, 0.25);
+  outline: none;
+}
+
+.lista-proyectos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.2rem;
+}
+
+.proyecto-card {
+  border-radius: 16px;
+  padding: 1.5rem;
+  background: #fff;
+  border-left: 5px solid #0a8046;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.proyecto-card:hover,
+.proyecto-card.seleccionado {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+}
+
+.proyecto-card h3 {
+  color: #0a8046;
+  margin-bottom: 0.8rem;
+}
+
+.proyecto-card p {
+  margin: 0.2rem 0;
+  color: #374742;
+}
+
+.proyecto-card .hint {
+  display: inline-block;
+  margin-top: 0.8rem;
+  font-size: 0.9rem;
+  color: #0a8046;
+}
+
+.panel-detalle {
+  margin-top: 2rem;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 1.8rem;
+  border-left: 6px solid #0a8046;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.1);
+}
+
+.panel-detalle h4 {
+  margin-bottom: 1rem;
+  color: #2f4642;
+}
+
+.tarjeta-estudiante {
+  border: 1px solid #e3efe6;
+  border-radius: 10px;
+  padding: 0.9rem 1rem;
+  margin-bottom: 1rem;
+  background: #f9fcfa;
+}
+
+.tarjeta-estudiante p {
+  margin: 0 0 0.4rem;
+  color: #32403b;
+}
+
+.documentos-estudiante a {
+  display: inline-block;
+  margin-right: 0.8rem;
+  color: #0c7fb0;
+  text-decoration: underline;
+}
+
+.sin-proyectos {
+  text-align: center;
+  color: #5a5a5a;
+}
+
+.ficha-vacia {
+  grid-column: 1 / -1;
+  padding: 1.5rem;
+  border: 1px dashed #ccc;
+  border-radius: 12px;
+  background: #fafafa;
+}
+
+.volver-container {
+  text-align: center;
+  margin-top: 2.5rem;
+}
+
+.btn-volver {
+  padding: 0.8rem 2rem;
+  background: #0a8046;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: true;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.btn-volver:hover {
+  background: #09673a;
+  transform: scale(1.03);
+}
+
+.alerta-error {
+  max-width: 900px;
+  margin: 0 auto 1rem;
+  padding: 0.8rem 1rem;
+  background: #ffe8e6;
+  border: 1px solid #ffb2ae;
+  border-radius: 10px;
+  color: #b0372f;
+}
+
+.cargando {
+  text-align: center;
+  font-weight: 600;
+  color: #0a8046;
+}

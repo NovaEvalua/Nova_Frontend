@@ -1,0 +1,125 @@
+.ranking-main {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.ranking-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  background: #f5fff7;
+  border: 1px solid #e0f2e9;
+  padding: 16px 20px;
+  border-radius: 12px;
+  margin-bottom: 18px;
+}
+
+.ranking-title {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.ranking-icon {
+  color: #0b7f38;
+  font-size: 32px;
+}
+
+.ranking-selector label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.ranking-selector select {
+  min-width: 240px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #c9e2d4;
+}
+
+.section-header {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.card {
+  border: 1px solid #e0f2e9;
+  border-radius: 12px;
+  padding: 14px;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+  position: relative;
+}
+
+.card.destacado {
+  border: 2px solid #0b7f38;
+  box-shadow: 0 6px 14px rgba(11, 127, 56, 0.1);
+}
+
+.badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #0b7f38;
+  color: #fff;
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+.card-row {
+  display: flex;
+  gap: 18px;
+}
+
+.muted {
+  color: #5f6f62;
+  font-size: 0.9rem;
+}
+
+.observaciones ul {
+  margin: 6px 0 0 18px;
+}
+
+.ranking-top,
+.ranking-migrupo,
+.ranking-tabla {
+  margin-top: 14px;
+  padding: 14px 10px;
+  border-top: 1px solid #e6f0ea;
+}
+
+.ranking-tabla table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+}
+
+.ranking-tabla th,
+.ranking-tabla td {
+  padding: 10px;
+  border-bottom: 1px solid #e6f0ea;
+  text-align: left;
+}
+
+.placeholder {
+  color: #5f6f62;
+  margin: 6px 0 0 4px;
+}
+
+.cargando {
+  text-align: center;
+  padding: 30px 0;
+}

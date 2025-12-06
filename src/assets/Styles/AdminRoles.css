@@ -1,0 +1,173 @@
+
+.admin-roles-container {
+  padding: 2rem;
+  background-color: #f4fdf8;
+  min-height: 80vh;
+  position: relative;
+}
+
+
+.titulo-roles {
+  text-align: center;
+  font-size: 2rem;
+  color: #0a8046;
+}
+
+.descripcion-roles {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 1rem;
+}
+
+
+.roles-seccion {
+  margin-bottom: 2rem;
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.seccion-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.toggle-btn {
+  background: #eaf7ee;
+  color: #0a8046;
+  border: 1px solid #c9e2d4;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.toggle-btn:hover { background: #d9f0e2; }
+
+.subtitulo-roles {
+  color: #0a8046;
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+  border-bottom: 2px solid #0a8046;
+  padding-bottom: 0.3rem;
+}
+
+
+.tabla-roles {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.tabla-roles th,
+.tabla-roles td {
+  padding: 0.8rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.tabla-roles th {
+  background-color: #0a8046;
+  color: white;
+  font-weight: 600;
+}
+
+.tabla-roles select {
+  padding: 0.4rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  width: 100%;
+}
+
+.filtros {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0.6rem 0 0.8rem 0;
+}
+.filtros-roles { display: flex; gap: 0.4rem; }
+.chip {
+  background: #eaf7ee;
+  color: #0a8046;
+  border: 1px solid #c9e2d4;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.chip.activo { background: #0a8046; color: #fff; border-color: #0a8046; }
+.filtros-selects { display: flex; gap: 0.6rem; }
+.select-filtro {
+  padding: 0.5rem 0.7rem;
+  border: 1px solid #c9e2d4;
+  border-radius: 8px;
+}
+
+
+.btn-asignar {
+  background-color: #0a8046;
+  color: white;
+  border: none;
+  padding: 0.4rem 1rem;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  width: 120px;
+  height: 36px;
+}
+
+.btn-asignar:hover {
+  background-color: #066437;
+}
+
+
+.admin-roles-container .volver-container {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin: 0;
+  z-index: 20;
+}
+
+.volver-btn {
+  background-color: #0a8046;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  box-sizing: border-box;
+  width: 180px;
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.volver-btn:hover {
+  background-color: #066437;
+}
+
+
+@media (max-width: 768px) {
+  .tabla-roles th,
+  .tabla-roles td {
+    font-size: 0.9rem;
+    padding: 0.6rem;
+  }
+
+  .subtitulo-roles {
+    font-size: 1.1rem;
+  }
+}

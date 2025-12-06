@@ -1,0 +1,458 @@
+/* === CONTENEDOR PRINCIPAL === */
+.admin-proyectos-container {
+  padding: 2rem;
+  padding-top: 3rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  background-color: #f4fdf8;
+  min-height: 90vh;
+  border-radius: 12px;
+  position: relative;
+}
+
+/* === TÍTULO Y DESCRIPCIÓN === */
+.titulo-proyectos {
+  text-align: center;
+  font-size: 2rem;
+  color: #0a8046;
+  margin-bottom: 0.3rem;
+}
+
+.descripcion-proyectos {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #444;
+  margin-bottom: 2rem;
+}
+
+/* === BOTÓN CREAR PROYECTO === */
+.crear-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 1.2rem;
+}
+
+.btn-crear {
+  background-color: #0a8046;
+  color: white;
+  padding: 0.6rem 1.4rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  width: 180px;
+  height: 42px;
+}
+
+.btn-crear:hover {
+  background-color: #066437;
+  transform: scale(1.03);
+}
+
+/* === BOTÓN ELIMINAR (mismo diseño que editar, en rojo) === */
+.btn-eliminar {
+  background-color: #dc3545;
+  color: white;
+  padding: 0.6rem 1.4rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  width: 120px;
+  height: 36px;
+}
+
+.btn-eliminar:hover { background-color: #bb2d3b; }
+
+/* === FORMULARIO DE PROYECTOS === */
+.formulario-proyecto {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+  max-width: 700px;
+  margin: 0 auto 2rem;
+  border-top: 6px solid #0a8046;
+}
+
+.formulario-proyecto h3 {
+  margin-bottom: 1.2rem;
+  color: #0a8046;
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.formulario-proyecto label {
+  font-weight: bold;
+  margin-bottom: 0.4rem;
+  display: block;
+  color: #333;
+}
+
+.formulario-proyecto input,
+.formulario-proyecto textarea,
+.formulario-proyecto select {
+  width: 100%;
+  padding: 0.7rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  resize: none;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+.formulario-proyecto input:focus,
+.formulario-proyecto textarea:focus,
+.formulario-proyecto select:focus {
+  border-color: #0a8046;
+  outline: none;
+}
+
+/* === BOTONES DEL MODAL === */
+.modal-acciones {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.6rem;
+  margin-top: 1rem;
+  flex-wrap: nowrap;
+}
+
+.modal-acciones .btn-crear,
+.modal-acciones .btn-cancelar {
+  margin: 0;
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 180px;
+  block-size: 42px;
+  padding: 0 1.2rem;
+}
+
+
+.btn-cancelar {
+  background-color: #ccc;
+  color: #222;
+  border: none;
+  padding: 0.6rem 1.4rem;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  width: 180px;
+  height: 42px;
+}
+
+.btn-cancelar:hover {
+  background-color: #b5b5b5;
+  transform: scale(1.03);
+}
+
+.btn-guardar {
+  background-color: #0a8046;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  width: 180px;
+  height: 42px;
+}
+
+.btn-guardar:hover {
+  background-color: #066437;
+  transform: scale(1.02);
+}
+
+/* === LISTA DE PROYECTOS === */
+.lista-proyectos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+/* === TARJETAS DE PROYECTO === */
+.proyecto-card {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  border-top: 6px solid #0a8046;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.proyecto-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.proyecto-card h3 {
+  margin-bottom: 0.8rem;
+  color: #0a8046;
+  font-size: 1.2rem;
+}
+
+.proyecto-card p {
+  margin: 0.4rem 0;
+  color: #333;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+
+
+.cronograma-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 8px;
+  align-items: end;
+}
+
+.cronograma-grid label {
+  font-weight: 600;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mini-input,
+.mini-select {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #c9e2d4;
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
+
+.mini-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.acciones-cronograma {
+  display: flex;
+  justify-content: flex-end;
+  margin: 8px 0 10px 0;
+}
+
+.agenda-compacta {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.08);
+}
+
+.agenda-compacta ul {
+  list-style: none;
+  padding: 0;
+  margin: 6px 0 0 0;
+}
+
+.agenda-compacta li {
+  font-size: 0.85rem;
+  line-height: 1.2;
+  padding: 4px 0;
+  border-bottom: 1px dashed #e3f2ea;
+}
+
+.agenda-compacta li:last-child {
+  border-bottom: none;
+}
+
+.mini-loading {
+  font-size: 0.85rem;
+}
+
+.mini-empty {
+  font-size: 0.85rem;
+  color: #777;
+}
+
+
+/* === BOTÓN DE DETALLE === */
+.btn-detalle {
+  background-color: #0a8046;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 0.8rem;
+  transition: all 0.2s ease-in-out;
+  width: 180px;
+  height: 42px;
+}
+
+.btn-detalle:hover {
+  background-color: #066437;
+  transform: scale(1.03);
+}
+
+/* === BOTÓN VOLVER === */
+.admin-proyectos-container .volver-container {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin: 0;
+  z-index: 20;
+}
+
+.volver-btn {
+  background-color: #0a8046;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.4rem;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  width: 180px;
+  height: 42px;
+}
+.volver-btn:hover { background-color: #066437; }
+
+
+/* === MODAL EDICIÓN RESPONSIVO === */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  z-index: 1000;
+}
+
+.modal-content {
+  width: min(760px, 92vw, 80vh);
+  height: min(760px, 92vw, 80vh);
+  border-radius: 12px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+
+/* Reutiliza estilos del formulario, pero limita altura en modal */
+.modal-content.formulario-proyecto {
+  margin: 0;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.modal-content.formulario-proyecto form {
+  flex: 1;
+  overflow-y: auto;
+}
+
+/* Inputs compactos en pantallas pequeñas */
+@media (max-width: 640px) {
+  .modal-content {
+    width: 90vw;
+    height: 90vw;
+  }
+  .formulario-proyecto {
+    padding: 1rem;
+  }
+  .formulario-proyecto input,
+  .formulario-proyecto textarea,
+  .formulario-proyecto select {
+    font-size: 0.95rem;
+    padding: 0.6rem;
+  }
+  .modal-acciones {
+    flex-direction: row;
+    align-items: center;
+  }
+  .modal-acciones .btn-crear,
+  .modal-acciones .btn-cancelar {
+    inline-size: 146px;
+    block-size: 42px;
+    padding: 0 1rem;
+  }
+}
+
+/* === DROPDOWNS PERSONALIZADOS === */
+.select-dropdown {
+  position: relative;
+  margin-bottom: 1rem;
+}
+
+.dropdown-toggle {
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fff;
+  text-align: left;
+  cursor: pointer;
+}
+
+.dropdown-toggle:focus {
+  outline: none;
+  border-color: #0a8046;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  background: #ffffff;
+  border: 1px solid #cfd8d3;
+  border-radius: 8px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  max-height: 240px;
+  overflow-y: auto;
+  z-index: 1100;
+}
+
+.dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  width: 100%;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.dropdown-item:hover {
+  background: #f5fff7;
+}
+
+.dropdown-item.selected {
+  background: #e9fff0;
+  color: #0a8046;
+  font-weight: 600;
+}
+
+.dropdown-item.selected::after {
+  content: "✓";
+  color: #0a8046;
+  margin-left: auto;
+  font-weight: 700;
+}
+
+.dropdown-item input[type="checkbox"] {
+  accent-color: #0a8046;
+}
+.btn-crear:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}

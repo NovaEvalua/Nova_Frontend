@@ -1,0 +1,115 @@
+
+.admin-main {
+  padding: 2rem;
+  text-align: center;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+
+.admin-main h2 {
+  color: #0a8046;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.admin-main p {
+  color: #444;
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+
+.admin-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+
+.admin-card {
+  background-color: #ffffff;
+  border-left: 6px solid #0a8046;
+  border-radius: 14px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  padding: 1.8rem 1.2rem;
+  width: 280px;
+  text-align: center;
+  transition: all 0.25s ease-in-out;
+  cursor: pointer;
+}
+
+.admin-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* === ÍCONOS === */
+.admin-icon {
+  font-size: 2.6rem;
+  color: #0a8046;
+  margin-bottom: 0.8rem;
+  transition: transform 0.25s;
+}
+
+.admin-card:hover .admin-icon {
+  transform: scale(1.1);
+}
+
+
+.admin-card h3 {
+  color: #0a8046;
+  margin-bottom: 0.5rem;
+  font-size: 1.25rem;
+}
+
+.admin-card p {
+  color: #555;
+  font-size: 0.95rem;
+  min-height: 45px;
+}
+
+
+.admin-card button {
+  background-color: #0a8046;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  margin-top: 1rem;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.15s ease;
+}
+
+.admin-card button:hover {
+  background-color: #066437;
+  transform: scale(1.05);
+}
+
+
+@media (max-width: 768px) {
+  .admin-card {
+    width: 90%;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-main {
+    padding: 1rem;
+  }
+
+  .admin-card {
+    width: 100%;
+  }
+
+  .admin-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .admin-card p {
+    font-size: 0.9rem;
+  }
+}

@@ -1,0 +1,147 @@
+.admin-fichas-container {
+  padding: 2rem;
+  background-color: #f8fcf8;
+  min-height: 85vh;
+  position: relative;
+}
+
+.titulo-fichas {
+  font-size: 1.8rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.descripcion-fichas {
+  text-align: center;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.crear-container {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.btn-crear {
+  background-color: #0a8046;
+  color: #fff;
+  border: none;
+  padding: 0.7rem 1.3rem;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 180px;
+  height: 42px;
+}
+
+.btn-crear:hover {
+  background-color: #066437;
+}
+
+.formulario-ficha {
+  background-color: #fff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  margin-bottom: 2rem;
+}
+
+.lista-fichas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.ficha-card {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 0.8rem 1rem;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-top: 6px solid #0a8046;
+}
+
+.ficha-card h4 {
+  font-size: 1rem;
+  margin-bottom: 0.4rem;
+  color: #0a8046;
+}
+
+.ficha-card p {
+  font-size: 0.9rem;
+  line-height: 1.3;
+  margin: 0.2rem 0;
+}
+
+.estado-container {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 0.6rem;
+}
+
+select {
+  padding: 0.4rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.ficha-card .estado-container select {
+  padding: 0.35rem 0.6rem;
+  font-size: 0.85rem;
+}
+
+.btn-volver {
+  display: block;
+  margin: 2rem auto;
+  background-color: #0a8046;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.2rem;
+  cursor: pointer;
+  font-weight: bold;
+  width: 180px;
+  height: 42px;
+}
+
+.btn-volver:hover { background-color: #066437; }
+.btn-eliminar {
+  background-color: #dc3545;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 120px;
+  height: 36px;
+}
+
+.btn-eliminar:hover { background-color: #bb2d3b; }
+.admin-fichas-container .volver-container {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin: 0;
+  z-index: 20;
+}
+
+.volver-btn {
+  background-color: #0a8046;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  box-sizing: border-box;
+  width: 180px;
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.volver-btn:hover { background-color: #066437; }

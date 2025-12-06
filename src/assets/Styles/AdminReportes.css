@@ -1,0 +1,93 @@
+.admin-reportes-container {
+  padding: 2rem;
+  padding-top: 3rem;
+  background-color: #f4fdf8;
+  min-height: 80vh;
+  position: relative;
+}
+
+.titulo-reportes {
+  text-align: center;
+  font-size: 2rem;
+  color: #0a8046;
+}
+
+.descripcion-reportes {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.acciones-reportes {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn-exportar {
+  background-color: #0a8046;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 180px;
+  height: 42px;
+}
+
+.btn-exportar:hover {
+  background-color: #066437;
+}
+
+.tabla-reportes {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.tabla-reportes th,
+.tabla-reportes td {
+  padding: 0.8rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.tabla-reportes th {
+  background-color: #0a8046;
+  color: white;
+  font-weight: 600;
+}
+
+.admin-reportes-container .volver-container {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin: 0;
+  z-index: 20;
+}
+
+.volver-btn {
+  background-color: #0a8046;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  box-sizing: border-box;
+  width: 180px;
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.volver-btn:hover {
+  background-color: #066437;
+}
